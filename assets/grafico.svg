@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 252" font-family="sans-serif">
+<rect width="760" height="252" fill="#0b1220"/>
+<text x="32" y="44" fill="#eef4fb" font-size="24" font-weight="bold">ARA 1802 · minutes per leg</text>
+<text x="32" y="92" fill="#c8d6e4" font-size="16">Blue Porto→Hospital</text>
+<rect x="300" y="72" width="380.0" height="26" rx="13" fill="#38bdf8"/>
+<text x="692.0" y="92" fill="#eef4fb" font-size="16" font-weight="bold">10.0 min</text>
+<text x="32" y="146" fill="#c8d6e4" font-size="16">Green Hospital→Campus</text>
+<rect x="300" y="126" width="76.0" height="26" rx="13" fill="#4ade80"/>
+<text x="388.0" y="146" fill="#eef4fb" font-size="16" font-weight="bold">2.0 min</text>
+<text x="32" y="200" fill="#c8d6e4" font-size="16">transfers</text>
+<rect x="300" y="180" width="152.0" height="26" rx="13" fill="#e2e8f0"/>
+<text x="464.0" y="200" fill="#eef4fb" font-size="16" font-weight="bold">4.0 min</text>
+</svg>
