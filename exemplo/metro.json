@@ -1,0 +1,99 @@
+{
+  "origin": "Porto",
+  "destination": "Campus",
+  "transfer_min": 4,
+  "lines": [
+    {
+      "name": "Red",
+      "color": "#f87171",
+      "stops": [
+        {
+          "name": "Central",
+          "min_from_prev": 0
+        },
+        {
+          "name": "Mercado",
+          "min_from_prev": 3
+        },
+        {
+          "name": "Museu",
+          "min_from_prev": 2
+        },
+        {
+          "name": "Universidade",
+          "min_from_prev": 4
+        },
+        {
+          "name": "Parque",
+          "min_from_prev": 3
+        }
+      ]
+    },
+    {
+      "name": "Blue",
+      "color": "#38bdf8",
+      "stops": [
+        {
+          "name": "Porto",
+          "min_from_prev": 0
+        },
+        {
+          "name": "Central",
+          "min_from_prev": 4
+        },
+        {
+          "name": "Estádio",
+          "min_from_prev": 3
+        },
+        {
+          "name": "Hospital",
+          "min_from_prev": 3
+        },
+        {
+          "name": "Aeroporto",
+          "min_from_prev": 6
+        }
+      ]
+    },
+    {
+      "name": "Green",
+      "color": "#4ade80",
+      "stops": [
+        {
+          "name": "Jardim",
+          "min_from_prev": 0
+        },
+        {
+          "name": "Museu",
+          "min_from_prev": 3
+        },
+        {
+          "name": "Hospital",
+          "min_from_prev": 4
+        },
+        {
+          "name": "Campus",
+          "min_from_prev": 2
+        }
+      ]
+    },
+    {
+      "name": "Yellow",
+      "color": "#facc15",
+      "stops": [
+        {
+          "name": "Parque",
+          "min_from_prev": 0
+        },
+        {
+          "name": "Campus",
+          "min_from_prev": 5
+        },
+        {
+          "name": "Terminal",
+          "min_from_prev": 4
+        }
+      ]
+    }
+  ]
+}
